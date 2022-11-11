@@ -1,3 +1,5 @@
+# Fixing the footprints in KiCad 6
+
 klepcbgen generates files in kicad 5 format. Fortunately, kicad 6 is able to read these files and save them in the new format. Unfortunately, some of the footprints changed between 5 and 6 which results in a number of error when updating the footprints (step 5 above). For now you'll have to change these  manually. In particular, you need to change the footprints for the SMD capacitors and resistors.
 
 To do this, perform the following steps:
