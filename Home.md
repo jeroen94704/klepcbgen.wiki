@@ -1,3 +1,1 @@
-Welcome to the klepcbgen wiki!
-
-[changing](Modifying-the-switch-matrix)
+Welcome to the klepcbgen wiki! Use the sidebar to the right for more information on a few topics
