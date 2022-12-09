@@ -1,4 +1,3 @@
-# Modifying the 
 The script follows some simple rules to group the key switches into rows and columns. This works OK in most cases, but sometimes the result is not ideal and routing the layout could be made simpler. For example, in the below image the switch K41 is assigned to Row 3 and Column 13.
 
 <img src="https://user-images.githubusercontent.com/548463/201046552-4ca00d18-b73d-4da4-a82a-195b724581eb.png" width="50%">

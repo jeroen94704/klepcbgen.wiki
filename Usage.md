@@ -1,14 +1,14 @@
 ## Generate the Kicad project
 
-First order of business is to generate the base Kicad project. For this you need to download the JSON file describing your keyboard layout from the [Keyboard Layout Editor](http://www.keyboard-layout-editor.com/) using the download button:
+First order of business is to generate the base Kicad project. For this you need to download the JSON file describing a keyboard layout from the [Keyboard Layout Editor](http://www.keyboard-layout-editor.com/) using the download button:
 
 <img src="images/kle_download.png" width="40%">
 
-Next, execute the script from the commandline with the necessary options. Using the provided example keyboard layout, this looks like this: 
+Next, execute the script from the commandline with the necessary options. Using the provided example keyboard layout looks like this:
 
 `python klepcbgen.py -o mykeyboard example_layout.json`
 
-This reads the layout described in "example_layout.json" and generates a KiCad project in the subdirectory "mykeyboard"
+The script reads the layout described in "example_layout.json" and generates a KiCad project in the subdirectory "mykeyboard"
 
 ## Fix the layout and schematic links
 

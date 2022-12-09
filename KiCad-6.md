@@ -10,4 +10,4 @@ To do this, perform the following steps:
 
 Repeat these steps for the resistors, changing their footprint library id to **Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder**
 
-Also note that the "Match Method" mentioned in the usage section is called "Re-link footprints to schematic symbols based on their reference designators" in kicad 6.
+Note that the "Match Method" mentioned in the usage section is called "Re-link footprints to schematic symbols based on their reference designators" in kicad 6.
